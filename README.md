@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I am a developer and data analyst based in Indonesia, currently studying at Universitas Pamulang. I build practical digital products, including offline-first web applications, progressive web apps, Android utilities, and data-focused tools. I am also interested in applying AI to research and productivity workflows.
+I am a developer and data analyst based in Indonesia, currently studying at Universitas Pamulang. I build practical digital products, including web applications, mobile tools, data-focused projects, and AI-assisted research workflows.
 
 - **Development:** JavaScript, TypeScript, React, Python, and Kotlin
 - **Focus areas:** Web and mobile development, data analysis, automation, and AI-assisted research
@@ -55,51 +55,45 @@ I am a developer and data analyst based in Indonesia, currently studying at Univ
 
 ## 🚀 Project Portfolio
 
-This portfolio highlights selected projects and areas of development across web, mobile, data, AI, and academic research. A dash (**—**) indicates that a public repository link is not currently listed.
+Selected public repositories across web development, AI, automation, academic research, and developer tools. Repository names link directly to their GitHub projects. Technologies are listed only when confirmed from repository metadata; see each repository for further details.
 
-### 🌐 Web Applications & PWAs
-
-| Project | Description | Repository | Skills | Technologies |
-|---|---|---|---|---|
-| Portfolio Website | Personal website showcasing projects and professional experience | — | UI/UX, responsive design, frontend development | HTML5, CSS3 |
-| Business Dashboard | Dashboard for analytics, automation, and activity monitoring | — | Dashboard development, data visualization, automation | React, TypeScript |
-
-### 📱 Android Applications
+### 🌐 Web Applications & Websites
 
 | Project | Description | Repository | Skills | Technologies |
 |---|---|---|---|---|
-| Mobile Utility App | Productivity and automation companion for mobile users | — | Android development, mobile automation | Kotlin, Android |
+| Ayam Penyet Sambel Ijo Alfariz | Restaurant website for Ayam Penyet Sambel Ijo Alfariz in Pamulang | [ayampenyetpamulang](https://github.com/oddycosplay/ayampenyetpamulang) · [Live site](https://ayamsambelijopamulang.my.id/) | Web development, restaurant website | TypeScript |
+| HMSI Website | Website for HMSI | [hmsiwebsite](https://github.com/oddycosplay/hmsiwebsite) | Web development | See repository |
+| Unpam Virtual | Virtual campus frontend | [unpam-virtual](https://github.com/oddycosplay/unpam-virtual) | Frontend development, virtual campus | TypeScript, CSS, JavaScript |
+| Portfolio Website | Personal portfolio website repository | [website-portofolio-oddy](https://github.com/oddycosplay/website-portofolio-oddy) | Web development, portfolio | HTML |
+| Rental Mobil Siliwangi | Car-rental website | [website-rental-mobil](https://github.com/oddycosplay/website-rental-mobil) | Web development, car-rental website | See repository |
+| JurnalPro | Journal-related application | [jurnalpro](https://github.com/oddycosplay/jurnalpro) | Application development | See repository |
 
-### 🟦 TypeScript Applications
-
-| Project | Description | Repository | Skills | Technologies |
-|---|---|---|---|---|
-| TypeScript Dashboard | Modern frontend application built with reusable components | — | Component architecture, frontend development | TypeScript, React |
-| Admin Panel | Internal interface for managing data through tables, charts, and forms | — | Admin interfaces, form design, data visualization | TypeScript, Next.js |
-
-### 📊 Data Analysis & Applications
+### 🤖 AI, Desktop & Developer Tools
 
 | Project | Description | Repository | Skills | Technologies |
 |---|---|---|---|---|
-| Data Insights Dashboard | Dashboard for KPI reporting and business analysis | — | Data analysis, KPI reporting, visualization | Python, Pandas |
-| Data Processing Tool | ETL and automation workflow for dataset processing | — | ETL, data processing, SQL | Python, SQL |
+| AI Research Agent | AI agent focused on research workflows | [ai-research-agent](https://github.com/oddycosplay/ai-research-agent) | Research workflows, information synthesis, agent development | TypeScript |
+| OpenBot | Local-first desktop workspace for persistent AI teammates, with dedicated workspaces and agent collaboration | [openbot](https://github.com/oddycosplay/openbot) | AI agents, desktop workspaces, automation | See repository |
+| Jarvis AI Assistant | Windows desktop UI concept featuring an AI assistant | [jarvis-ai-asisten-](https://github.com/oddycosplay/jarvis-ai-asisten-) | AI assistant, desktop UI | See repository |
+| Google Form Plugin | Google Forms-related plugin | [googleform-plugin](https://github.com/oddycosplay/googleform-plugin) | Plugin development, form workflows | See repository |
+| Figcraft Antigravity | Figcraft/Antigravity project | [figcraft-antigravity](https://github.com/oddycosplay/figcraft-antigravity) | See repository | See repository |
+| Antigravity Figcraft Plugin | Figcraft plugin for Antigravity | [antigravity-figcraft-plugin](https://github.com/oddycosplay/antigravity-figcraft-plugin) | Plugin development | See repository |
+| Figcraft Swarm Plugin | Figcraft swarm plugin | [figcraft-swarm-plugin](https://github.com/oddycosplay/figcraft-swarm-plugin) | Plugin development, agent workflows | See repository |
+| Mentari Unpam Automation | Automation script for Mentari Unpam | [Mentari-Unpam-Automation](https://github.com/oddycosplay/Mentari-Unpam-Automation) | Automation, scripting | JavaScript |
+| Awesome GitHub README Generator | Tool for generating GitHub profile or repository README files | [Awesome-Github-Readme-Generator](https://github.com/oddycosplay/Awesome-Github-Readme-Generator) | README generation, developer tooling | See repository |
 
-### 🐍 Python Applications
+### 🎮 Games
 
 | Project | Description | Repository | Skills | Technologies |
 |---|---|---|---|---|
-| OpenJarvis | Voice assistant featuring text-to-speech, chatbot, and automation capabilities | — | Voice interfaces, chatbot development, automation | Python |
-| codeflow-ai-reviewer | AI-assisted code review bot for GitHub pull requests | — | AI integration, code review workflows, CI/CD | Python, GitHub Actions |
+| MARVEL SPEEDSTROM | Racing game project | [MARVEL-SPEEDSTROM](https://github.com/oddycosplay/MARVEL-SPEEDSTROM) | Game development | See repository |
 
 ### 🎓 Academic Projects & Research <a id="academic-projects"></a>
 
-![Academic Research](https://img.shields.io/badge/Academic-Research%20%26%20Learning-6A5ACD?style=flat-square&logo=google-scholar&logoColor=white)
-
 | Project | Description | Repository | Skills | Technologies |
 |---|---|---|---|---|
-| Agent Skripsi | AI agent project supporting academic and thesis-related work | [agent-skripsi-ku](https://github.com/oddycosplay/agent-skripsi-ku) | Academic research, thesis support, AI agents | — |
-| AI Research Agent | AI agent focused on research workflows | [ai-research-agent](https://github.com/oddycosplay/ai-research-agent) | Research workflows, information synthesis, agent development | TypeScript |
-| Scopus Q1 Introduction Evaluator | Skill for evaluating a research manuscript’s introduction using four guiding questions | [Repository](https://github.com/oddycosplay/Skill-Scopus-Q1-Introduction-Evaluator.md) | Academic writing, manuscript evaluation, research methodology | — |
+| Agent Skripsi | AI agent project supporting academic and thesis-related work | [agent-skripsi-ku](https://github.com/oddycosplay/agent-skripsi-ku) | Academic research, thesis support, AI agents | See repository |
+| Scopus Q1 Introduction Evaluator | Skill for evaluating a research manuscript’s introduction using four guiding questions | [Skill-Scopus-Q1-Introduction-Evaluator.md](https://github.com/oddycosplay/Skill-Scopus-Q1-Introduction-Evaluator.md) | Academic writing, manuscript evaluation, research methodology | See repository |
 
 ---
 
